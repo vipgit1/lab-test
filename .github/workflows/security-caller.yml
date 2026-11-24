@@ -1,0 +1,24 @@
+name: security
+
+on:
+  push:
+    branches: [ lirantal-patch-1 ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+  security-events: write
+  pull-requests: write
+
+jobs:
+  scan:
+    uses: vipgit1/security-templates/.github/workflows/snyk-scan.yml@605f99e89cee7b9681381f730d56a76aaafa64c8  # main, 2026-11-18
+      
+      
+    with:
+      severity-threshold: high
+      enforce-gate: false
+    secrets:
+      SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
