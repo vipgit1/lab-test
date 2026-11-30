@@ -1,0 +1,10 @@
+{
+  "exceptions": [
+    {
+      "id": "SNYK-JS-YOURREALID",
+      "reason": "Demo exception. Not reachable in this sample app. Ticket SEC-001.",
+      "owner": "vipgit1",
+      "expires": "2027-01-31"
+    }
+  ]
+}
