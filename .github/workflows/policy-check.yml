@@ -17,4 +17,4 @@ jobs:
         with:
           python-version: "3.12"
       - name: Check exception policy
-        run: python3 policy/check_exceptions.py
+        run: python3 policy/check_security_policy.py
