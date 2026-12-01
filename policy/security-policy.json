@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "rules": {
+    "pin-actions-to-sha":        {"enabled": true, "description": "Every third-party action must be pinned to a 40-character commit ID."},
+    "no-pull-request-target":    {"enabled": true, "description": "Do not use the pull_request_target trigger (it runs with secrets on untrusted code)."},
+    "require-permissions-block": {"enabled": true, "description": "Every workflow must declare a permissions block."},
+    "no-write-all":              {"enabled": true, "description": "Do not grant permissions: write-all."},
+    "lockfile-required":         {"enabled": true, "description": "If package.json exists, package-lock.json must exist too."},
+    "minimum-severity-high":     {"enabled": true, "description": "The scan's severity-threshold must be high or critical.", "minimum": "high"}
+  }
+}
