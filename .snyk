@@ -1,0 +1,6 @@
+version: v1.25.0
+ignore:
+  SNYK-JS-LODASH-73639:
+    - '*':
+        reason: Demo exception. Not reachable in this sample app. Ticket SEC-001.
+        expires: 2027-01-31T00:00:00.000Z
